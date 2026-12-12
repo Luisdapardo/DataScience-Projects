@@ -58,5 +58,25 @@ These results show strong predictive performance and good generalization.
 ```text
 Machine-Learning/
 ├── Readme.md
+├── requirements.txt
 └── resale_price_prediction.ipynb
 ```
+
+---
+
+## How to run
+
+The notebook downloads the data itself from Kaggle with `kagglehub` ("Resale HDB Flat Prices", CC0), so no local files are needed.
+
+**Google Colab (no installation):** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Luisdapardo/DataScience-Projects/blob/main/Machine-Learning/resale_price_prediction.ipynb)
+
+Open it and choose Runtime → Run all. The first cell installs the packages the notebook needs. The hyperparameter search (GridSearchCV with Random Forest) can take a while.
+
+**Locally:**
+
+```bash
+pip install -r requirements.txt
+jupyter notebook
+```
+
+If Kaggle asks for authentication, create a free API token in your Kaggle account settings.
