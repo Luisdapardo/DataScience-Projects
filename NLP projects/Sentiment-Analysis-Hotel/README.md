@@ -1,35 +1,35 @@
 # Sentiment Analysis for Hotel Reviews
 
 ## Project Overview
-This project applies Natural Language Processing (NLP) techniques to classify hotel reviews as positive or negative.
+This project applies Natural Language Processing (NLP) techniques to classify hotel reviews as positive, neutral or negative.
 
 The goal is to analyze customer feedback and extract sentiment information to better understand customer satisfaction in the hospitality industry.
+
+---
+
+## Data
+
+"Trip Advisor Hotel Reviews" (Kaggle): 20,491 reviews with a 1–5 rating, grouped into positive, neutral and negative sentiment. The classes are unbalanced (15,093 positive reviews).
 
 ---
 
 ## Approach
 
 - Text preprocessing (cleaning, tokenization, normalization)
-- Conversion of text into numerical features (e.g., TF-IDF / vectorization)
-- Training machine learning models for sentiment classification
-
----
-
-## Methodology
-
-- Data loading and preprocessing  
-- Feature extraction from textual data  
-- Model training for binary classification  
-- Model evaluation using standard metrics  
+- Conversion of text into numerical features (TF-IDF)
+- Train / validation / test split, with SMOTE to balance the training set
+- Comparison of Logistic Regression, Decision Tree and Random Forest
 
 ---
 
 ## Results
 
-- The model successfully classifies hotel reviews into sentiment categories  
-- Demonstrates the effectiveness of machine learning for text classification tasks
-- The model has an easy time when predicting positive sentiments from reviews (F1 score of 92%).
-- In the case of Negative sentiments the model does not perform as well as with the previous category but still manages to deliver a great level of performance (F1 score of 75%).
+Logistic Regression performed best. On the test set (4,099 reviews):
+
+- Accuracy: 83.5%, weighted F1 score: 0.84
+- Positive reviews: F1 0.92
+- Negative reviews: F1 0.75
+- Neutral reviews: F1 0.36, the hardest class and also the smallest one (2,184 reviews).
 
 ---
 
@@ -48,4 +48,5 @@ The goal is to analyze customer feedback and extract sentiment information to be
 ```text
 Sentiment-Analysis-Hotel/
 ├── README.md
-├── sentiment_analysis_model.ipynb
+└── sentiment_analysis_model.ipynb
+```
