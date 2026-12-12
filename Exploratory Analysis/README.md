@@ -41,3 +41,20 @@ No sales or profit data, and ratings may depend on factors not in the dataset.
 ## Tools
 
 Python, pandas, matplotlib
+
+## How to run
+
+The notebook downloads the data itself from Kaggle with `kagglehub`, so no local files are needed.
+
+**Google Colab (no installation):** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Luisdapardo/DataScience-Projects/blob/main/Exploratory%20Analysis/Outstanding%20in%20the%20chocolate%20bar%20market.ipynb)
+
+Open it and choose Runtime → Run all. The first cell installs the packages the notebook needs.
+
+**Locally:**
+
+```bash
+pip install -r requirements.txt
+jupyter notebook
+```
+
+If Kaggle asks for authentication, create a free API token in your Kaggle account settings.
