@@ -8,7 +8,7 @@ The objective is to support real-estate decision-making by predicting property p
 ---
 
 ## Dataset
-The project combines two resale flat price datasets covering:
+The project combines two resale flat price datasets from Singapore's Housing & Development Board (HDB), obtained via Kaggle ("Resale HDB Flat Prices"), covering:
 - 2015–2016
 - 2017 onwards
 
@@ -56,6 +56,7 @@ These results show strong predictive performance and good generalization.
 
 ## Repository Structure
 ```text
-Resale-Price-Prediction/
-├── README.md
-├── resale_price_prediction.ipynb
+Machine-Learning/
+├── Readme.md
+└── resale_price_prediction.ipynb
+```
