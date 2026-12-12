@@ -70,7 +70,7 @@ The notebook downloads the data itself from Kaggle with `kagglehub` ("Resale HDB
 
 **Google Colab (no installation):** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Luisdapardo/DataScience-Projects/blob/main/Machine-Learning/resale_price_prediction.ipynb)
 
-Open it and choose Runtime → Run all. The first cell installs the packages the notebook needs. The hyperparameter search (GridSearchCV with Random Forest) can take a while.
+Open it and choose Runtime → Run all. The first cell installs the packages the notebook needs. The hyperparameter search (GridSearchCV with Random Forest) can take a while. Before the final model, a cell frees the earlier Random Forests from memory so the notebook fits in the RAM of the free Colab tier; results are not affected. Tested from a fresh Colab session on 12 December 2026 (validation and test metrics identical to the ones above).
 
 **Locally:**
 
