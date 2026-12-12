@@ -48,7 +48,7 @@ The notebook downloads the data itself from Kaggle with `kagglehub`, so no local
 
 **Google Colab (no installation):** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Luisdapardo/DataScience-Projects/blob/main/Exploratory%20Analysis/Outstanding%20in%20the%20chocolate%20bar%20market.ipynb)
 
-Open it and choose Runtime → Run all. The first cell installs the packages the notebook needs.
+Open it and choose Runtime → Run all. The first cell installs the packages the notebook needs. Tested from a fresh Colab session on 12 December 2026.
 
 **Locally:**
 
