@@ -59,7 +59,7 @@ The notebook downloads the data itself from Kaggle with `kagglehub`, so no local
 
 **Google Colab (no installation):** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Luisdapardo/DataScience-Projects/blob/main/NLP%20projects/Sentiment-Analysis-Hotel/sentiment_analysis_model.ipynb)
 
-Open it and choose Runtime → Run all. The first cell installs the packages the notebook needs. Random seeds are fixed, so the results should match the ones above.
+Open it and choose Runtime → Run all. The first cell installs the packages the notebook needs. Random seeds are fixed, so the results should match the ones above. Tested from a fresh Colab session on 12 December 2026.
 
 **Locally:**
 
