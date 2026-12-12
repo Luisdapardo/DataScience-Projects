@@ -15,7 +15,7 @@ Comparison of word-based and writing-style-based approaches for fake news classi
 ### 🔹 [Resale Price Prediction (Machine Learning)](./Machine-Learning)
 End-to-end machine learning pipeline for real estate price prediction.
 
-## 🚀 Example Project
+## Example output: Face Mask Detection
 
 ![Mask Detection](./Computer-Vision/mask_detection_example.png)
 
