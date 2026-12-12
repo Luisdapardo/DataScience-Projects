@@ -15,6 +15,9 @@ Comparison of word-based and writing-style-based approaches for fake news classi
 ### 🔹 [Resale Price Prediction (Machine Learning)](./Machine-Learning)
 End-to-end machine learning pipeline for real estate price prediction.
 
+### 🔹 [Ramen Market Entry (Data Visualization)](./Data%20Visualization%20and%20Communication)
+Visual market analysis of 4,113 rated ramen products to guide a new brand on where to launch, whom to benchmark and what to offer.
+
 ## Example output: Face Mask Detection
 
 ![Mask Detection](./Computer-Vision/mask_detection_example.png)
