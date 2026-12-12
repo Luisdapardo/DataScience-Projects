@@ -65,7 +65,32 @@ computationally efficient alternative. Combining both approaches could further i
 
 ## Repository Structure
 
+```text
 Fake-News-Detection/
 ├── README.md
+├── requirements.txt
 ├── writing_style_model.ipynb
-├── word_importance_model.ipynb
+└── word_importance_model.ipynb
+```
+
+---
+
+## How to run
+
+Both notebooks download the data themselves from Kaggle with `kagglehub` ("Fake News Detection" by B. Jikadara, a copy of the ISOT dataset, CC BY 4.0), so no local files are needed.
+
+**Google Colab (no installation):**
+
+- Writing style model: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Luisdapardo/DataScience-Projects/blob/main/NLP%20projects/Fake-News-Detection/writing_style_model.ipynb)
+- Word importance model: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Luisdapardo/DataScience-Projects/blob/main/NLP%20projects/Fake-News-Detection/word_importance_model.ipynb)
+
+Open a notebook and choose Runtime → Run all. The first cell installs the packages the notebook needs.
+
+**Locally:**
+
+```bash
+pip install -r requirements.txt
+jupyter notebook
+```
+
+If Kaggle asks for authentication, create a free API token in your Kaggle account settings.
