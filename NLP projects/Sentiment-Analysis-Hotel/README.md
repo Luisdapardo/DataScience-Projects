@@ -50,3 +50,22 @@ Sentiment-Analysis-Hotel/
 ├── README.md
 └── sentiment_analysis_model.ipynb
 ```
+
+---
+
+## How to run
+
+The notebook downloads the data itself from Kaggle with `kagglehub`, so no local files are needed.
+
+**Google Colab (no installation):** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Luisdapardo/DataScience-Projects/blob/main/NLP%20projects/Sentiment-Analysis-Hotel/sentiment_analysis_model.ipynb)
+
+Open it and choose Runtime → Run all. The first cell installs the packages the notebook needs. Random seeds are fixed, so the results should match the ones above.
+
+**Locally:**
+
+```bash
+pip install -r requirements.txt
+jupyter notebook
+```
+
+If Kaggle asks for authentication, create a free API token in your Kaggle account settings.
