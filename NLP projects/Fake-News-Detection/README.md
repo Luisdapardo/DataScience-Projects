@@ -84,7 +84,9 @@ Both notebooks download the data themselves from Kaggle with `kagglehub` ("Fake 
 - Writing style model: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Luisdapardo/DataScience-Projects/blob/main/NLP%20projects/Fake-News-Detection/writing_style_model.ipynb)
 - Word importance model: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Luisdapardo/DataScience-Projects/blob/main/NLP%20projects/Fake-News-Detection/word_importance_model.ipynb)
 
-Open a notebook and choose Runtime → Run all. The first cell installs the packages the notebook needs.
+Open a notebook and choose Runtime → Run all. The first cell installs the packages the notebook needs. In the word importance notebook the hyperparameter search is optional (`RUN_SEARCH = False` by default) because it takes about 5 hours on free Colab; the final model uses the hyperparameters found by the original search.
+
+Tested from a fresh Colab session on 12 December 2026: same data and split (test set of 2,121 true and 2,348 fake articles). With newer library versions (mainly XGBoost) the test F1 was 92.56% for the writing style model and 99.87% for the word importance model, compared with 92.37% and 99.85% in the original run.
 
 **Locally:**
 
