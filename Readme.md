@@ -1,7 +1,6 @@
-# Data Science Portfolio – Luis David Pardo Pedraza
+# Data Science Portfolio: Luis David Pardo
 
-## About Me
-Data Scientist specialized in Machine Learning, NLP, and Computer Vision, with hands-on experience building end-to-end models and data-driven solutions.
+Projects from my M.Sc. in Data Science, AI & Digital Business (GISMA, grade 1.6) and from 250+ hours of self-directed training in Python and statistics. My professional background is strategic planning and KPI management; I use these methods to support business decisions.
 
 ---
 
