@@ -10,11 +10,19 @@ The model classifies facial images into two categories:
 
 ---
 
+## Data
+
+- Training and validation: "Real-time Face Mask Detection using openCV" (Kaggle), 1,376 images (690 with mask, 686 without), split into 1,101 for training and 275 for validation.
+- Test: an independent image dataset from a different source, balanced between both classes (260 images evaluated).
+
+---
+
 ## Approach
 
-- Image preprocessing (resizing, normalization)
-- Feature extraction from image data
-- Training a deep learning model for binary image classification
+- Image preprocessing (resizing to 150x150, normalization)
+- Data augmentation on the training set (rotation, shift, shear, zoom, flip)
+- Convolutional neural network (3 convolutional layers, dense layer of 256 neurons, dropout 0.4)
+- Comparison against alternative architectures and hyperparameters
 
 ## Example Input
 ![Mask Detection Example](./mask_detection_example.png)
@@ -23,19 +31,11 @@ The model classifies facial images into two categories:
 
 ---
 
-## Methodology
-
-- Data loading and labeling of mask / no-mask images  
-- Image preprocessing and preparation  
-- Model training using deep learning techniques  
-- Evaluation on validation/test data  
-
----
-
 ## Results
 
-- The model successfully classifies images of faces with and without masks  
-- Demonstrates the effectiveness of deep learning for image classification tasks  
+- Validation accuracy: 99.6% (validation loss 0.016).
+- Independent test set: 70.4% accuracy. The model classified 127 of 130 "without mask" images correctly, but only 56 of 130 "with mask" images.
+- The gap between validation and test shows that the model does not yet generalize well to images from a new source. More varied training data is the next step before any real deployment.
 
 ---
 
@@ -51,6 +51,9 @@ The model classifies facial images into two categories:
 ## Repository Structure
 
 ```text
-Mask-Detection/
+Computer-Vision/
 ├── README.md
-├── mask_detection_model.ipynb
+├── face_mask_detection_model.ipynb
+├── mask_detection_example.png
+└── model_accuracy.png
+```
