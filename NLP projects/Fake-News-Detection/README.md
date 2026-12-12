@@ -1,5 +1,7 @@
 # Fake News Detection using Writing Style and Text Features
 
+**Full write-up:** [Writing style vs. word importance in fake news detection (paper, PDF)](https://github.com/Luisdapardo/Fake-news-detection/blob/main/Writing%20Style%20vs%20Word%20Importance_Fake%20News_NLP%20project.pdf), with the full methodology, results and business implications.
+
 ## Project Overview
 This project addresses the fake news detection problem using two different approaches:
 
