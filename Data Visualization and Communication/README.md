@@ -52,7 +52,7 @@ The notebook downloads the data itself from Kaggle with `kagglehub`, so no local
 
 **Google Colab (no installation):** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Luisdapardo/DataScience-Projects/blob/main/Data%20Visualization%20and%20Communication/Exploring%20and%20visualizing%20data%20from%20the%20Ramen%20market.ipynb)
 
-Add a first cell with `!pip install -q kagglehub "kaleido==0.2.1" wordcloud`, restart the session (Runtime → Restart session) and then run all cells. Kaleido 0.2.1 is needed to export the Plotly charts as images; newer Kaleido versions are not compatible with Plotly 5 and need Chrome. Tested in Google Colab on 12 December 2026.
+Open it and choose Runtime → Run all. The first cell installs the packages the notebook needs; Kaleido is pinned to 0.2.1 because newer versions are not compatible with Plotly 5 and need Chrome. Tested from a fresh Colab session on 12 December 2026.
 
 **Locally:**
 
