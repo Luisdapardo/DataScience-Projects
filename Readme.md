@@ -17,7 +17,7 @@ Projects from my M.Sc. in Data Science, AI & Digital Business (GISMA, grade 1.6)
 - **[Fake News Detection](./NLP%20projects/Fake-News-Detection)**: 5 writing-style features vs. a 5,000-term TF-IDF model (F1 92.4% vs. 99.85%).
 
 ### Computer vision
-- **[Face Mask Detection](./Computer-Vision)**: CNN with 99.6% validation accuracy, 70.4% on an independent test set.
+- **[Face Mask Detection](./Computer-Vision)**: CNN with 99% validation accuracy, 62.5% on an independent test set.
 
 ## Example output: Face Mask Detection
 
