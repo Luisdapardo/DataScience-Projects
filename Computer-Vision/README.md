@@ -39,6 +39,20 @@ The model classifies facial images into two categories:
 
 ---
 
+## How to run
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Luisdapardo/DataScience-Projects/blob/main/Computer-Vision/face_mask_detection_model.ipynb)
+
+1. Open the notebook in Colab with the badge above.
+2. Select a GPU runtime: Runtime > Change runtime type > T4 GPU.
+3. Run all cells. Both datasets are downloaded automatically from Kaggle with `kagglehub`, and the balanced test set is built by code.
+
+The hyperparameter experiments are switched off by default (`RUN_EXPERIMENTS = False`) because they take several hours. Set it to `True` to run them again.
+
+To run it locally instead: `pip install -r requirements.txt`.
+
+---
+
 ## Technologies Used
 
 - Python  
@@ -54,6 +68,7 @@ The model classifies facial images into two categories:
 Computer-Vision/
 ├── README.md
 ├── face_mask_detection_model.ipynb
+├── requirements.txt
 ├── mask_detection_example.png
 └── model_accuracy.png
 ```
