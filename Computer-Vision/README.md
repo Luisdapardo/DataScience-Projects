@@ -13,7 +13,7 @@ The model classifies facial images into two categories:
 ## Data
 
 - Training and validation: "Real-time Face Mask Detection using openCV" (Kaggle), 1,376 images (690 with mask, 686 without), split into 1,101 for training and 275 for validation.
-- Test: an independent image dataset from a different source, balanced between both classes (260 images evaluated).
+- Test: an independent image dataset from a different source, balanced between both classes (131 with mask, 130 without mask).
 
 ---
 
@@ -33,9 +33,12 @@ The model classifies facial images into two categories:
 
 ## Results
 
-- Validation accuracy: 99.6% (validation loss 0.016).
-- Independent test set: 70.4% accuracy. The model classified 127 of 130 "without mask" images correctly, but only 56 of 130 "with mask" images.
-- The gap between validation and test shows that the model does not yet generalize well to images from a new source. More varied training data is the next step before any real deployment.
+- Validation accuracy: 98.8% in a fresh Colab run (99.6% in the original run).
+- Independent test set (261 images from a different source): 62.5% accuracy. The model recognized 116 of 130 "without mask" images, but only 47 of 131 "with mask" images.
+- The saved outputs in the notebook show 70.4% on the test set. That evaluation used the last model from the hyperparameter loop instead of the selected model, because the loop reused the same variable name. The notebook is now fixed, and 62.5% is the result for the selected model.
+- The gap between validation and test shows that the model does not generalize well to images from a new source. More varied training data or a pretrained network (transfer learning) would be the next step.
+
+*Tested from a fresh Colab session (T4 GPU) on 13 December 2026.*
 
 ---
 
